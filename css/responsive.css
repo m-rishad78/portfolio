@@ -13,3 +13,93 @@
   .hero-socials { flex-wrap: wrap; }
   .nav-logo { font-size: 1.08rem; }
 }
+
+/* Additional responsive fixes and smoother scaling for a range of devices */
+
+/* Tweak hero sizing while preserving two-column layout on large laptops */
+@media (max-width: 1200px) {
+  .hero-title { font-size: clamp(2.4rem, 2.8vw, 3.25rem); }
+  .hero-subtitle { font-size: 1.25rem; }
+  /* keep two columns but reduce the visual width to preserve layout balance */
+  .hero-container { grid-template-columns: 1.05fr 0.95fr; gap: 1rem; }
+  .hero-visual { justify-self: end; max-width: 460px; }
+  .code-card-glass { max-width: 420px; }
+}
+
+/* Stack hero to single column on smaller viewports (tablets and below) */
+@media (max-width: 992px) {
+  .hero-container { grid-template-columns: 1fr; gap: 1.25rem; }
+  .hero-visual { justify-self: center; max-width: 100%; }
+  .code-card-glass { transform: none; margin: 0 auto; }
+  /* ensure project cards stop using desktop grid spans */
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-card { grid-column: auto !important; grid-row: auto !important; }
+}
+
+/* Tablet and small laptop adjustments */
+@media (max-width: 992px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-img-wrapper { height: 220px; }
+  .project-card { grid-column: auto !important; grid-row: auto !important; }
+}
+
+/* Typical mobile widths */
+@media (max-width: 768px) {
+  .section { padding: 3.2rem 0; }
+  .hero { padding-top: 1.2rem; }
+  .hero-bg-glow { width: min(420px, 55vw); height: min(420px, 55vw); top: 12%; }
+  #jellyfishContainer { width: 160px; height: 220px; left: 6%; top: 6%; }
+  .code-card-glass { transform: none; }
+  .hero-title { font-size: clamp(1.6rem, 6.2vw, 2.6rem); }
+  .hero-description { max-width: 100%; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-img-wrapper { height: clamp(160px, 28vw, 260px); }
+  .project-card { gap: 0.5rem; }
+  .project-card .project-content { padding: 1rem; }
+  .project-card { grid-column: auto !important; grid-row: auto !important; }
+  .container { max-width: 100%; }
+
+  /* Center and use full width on small screens */
+  .main, .main-wrapper { padding-left: 0; padding-right: 0; }
+  .container { width: 100%; max-width: 100%; padding-left: 1rem; padding-right: 1rem; margin: 0 auto; }
+  .hero-container, .about-container, .skills-categories, .projects-grid { grid-template-columns: 1fr; justify-items: center; align-items: center; }
+  .hero-data, .about-content, .skill-card, .project-content { text-align: center; }
+  .hero-visual { margin: 0 auto; width: 100%; max-width: 520px; }
+  .project-card { width: 100%; max-width: 760px; }
+  .project-img-wrapper { width: 100%; }
+  .project-badges { justify-content: center; }
+}
+
+/* Narrow phones */
+@media (max-width: 480px) {
+  .hero-title { font-size: clamp(1.4rem, 8vw, 1.95rem); }
+  .hero-subtitle { font-size: 1rem; }
+  .hero-buttons { gap: 0.6rem; }
+  .btn { padding: 0.6rem 1rem; }
+  .project-badges .badge { font-size: 0.68rem; padding: 0.15rem 0.45rem; }
+  .icon-nav-wrapper { padding: 0.35rem 0.5rem; }
+
+  /* tighter centering for very narrow phones */
+  .container { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .project-card { max-width: 100%; }
+}
+
+/* Very small screens (320px) - ensure no horizontal overflow */
+@media (max-width: 360px) {
+  html, body { -webkit-text-size-adjust: 100%; }
+  .container { padding-left: 1rem; padding-right: 1rem; }
+  .hero-description { font-size: 0.95rem; }
+  .project-img-wrapper { height: clamp(140px, 34vw, 220px); }
+}
+
+/* Ensure images never overflow their containers */
+.projects-grid img, .project-img-wrapper img, .hero-visual img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Hide large tooltips on small touch devices (defensive) */
+@media (max-width: 768px) {
+  .icon-nav-link::after { display: none; }
+}

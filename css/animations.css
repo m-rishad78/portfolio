@@ -35,6 +35,6 @@
   width: 0.34rem;
   height: 0.74rem;
   border-radius: 999px;
-  background: var(--muted);
+  background: var(--neon-green);
   animation: drift 1.2s ease-in-out infinite;
 }

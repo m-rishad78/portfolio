@@ -15,11 +15,13 @@
     --glow: rgba(166, 161, 147, 0.12);
     --glow-soft: rgba(166, 161, 147, 0.05);
     --glow-strong: rgba(166, 161, 147, 0.22);
-    --ghost-bg: rgba(166, 161, 147, 0.08);
+    --ghost-bg: rgba(166, 161, 147, 0.2);
     --ghost-bg-strong: rgba(166, 161, 147, 0.12);
     --code-card-header: #282e2d;
     --code-card-body: #aca89e;
     --code-card-text: #282e2d;
+    --nav-icon-color: rgba(166, 161, 147, 0.72);
+    --neon-green: rgba(0, 255, 64, 0.6);
 
     /* Brand Colors */
     --primary: #6d6d6d;
@@ -34,12 +36,6 @@
     --heading-color: #A6A193;
     --muted: rgba(166, 161, 147, 0.72);
     --border: #6d6d6d;
-
-    --code-func: rgb(68, 102, 0);
-    --code-keyword: rgb(0, 0, 0);
-    --code-class: rgb(94, 0, 0);
-    --code-type: rgb(0, 0, 0);
-    --code-string: rgb(109, 109, 0);
 
     /* Fonts */
     --font-heading: 'Poppins', sans-serif;
@@ -70,7 +66,7 @@
 
 /* Light Theme Variables */
 [data-theme="light"] {
-    --bg-color: #A6A193;
+    --bg-color: #c5c5c4;
     --card-bg: rgba(14, 43, 36, 0.12);
     --card-border: rgba(11, 29, 52, 0.32);
     --glass-bg: rgba(14, 43, 36, 0.14);
@@ -82,7 +78,7 @@
     --glow: rgba(14, 43, 36, 0.08);
     --glow-soft: rgba(14, 43, 36, 0.05);
     --glow-strong: rgba(14, 43, 36, 0.14);
-    --ghost-bg: rgba(14, 43, 36, 0.08);
+    --ghost-bg: rgba(18, 44, 38, 0.603);
     --ghost-bg-strong: rgba(14, 43, 36, 0.12);
     --primary: #4a5553;
     --primary-text: #A6A193;
@@ -92,18 +88,14 @@
     --code-card-header: #A6A193;
     --code-card-body: #282e2d;
     --code-card-text: #A6A193;
+    --nav-icon-color: rgba(0, 0, 0, 0.72);
+    --neon-green: rgb(18, 156, 0);
 
     --text-color: #282e2d;
     --muted-text: rgba(14, 43, 36, 0.72);
-    --heading-color: #282e2d;
+    --heading-color: #000000;
     --muted: rgba(14, 43, 36, 0.72);
     --border: #5e5e5e;
-
-    --code-func: rgb(110, 165, 0);
-    --code-keyword: #A6A193;
-    --code-class: rgb(155, 0, 0);
-    --code-type: rgb(110, 165, 0);
-    --code-string: rgb(150, 150, 0);
 }
 
 /* ==========================================================================
@@ -149,6 +141,7 @@ img,
 svg {
     display: block;
     max-width: 100%;
+    color: var(--neon-green);
 }
 
 button,
@@ -660,7 +653,7 @@ button {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: var(--code-func);
+    background: var(--neon-green);
     box-shadow: 0 0 8px var(--glow-strong);
 }
 
@@ -681,7 +674,7 @@ button {
 }
 
 .typing-effect {
-    color: var(--primary);
+    color: var(--neon-green);
 }
 
 .cursor {
@@ -744,7 +737,7 @@ button {
 
 .social-link:hover {
     color: var(--heading-color);
-    border-color: var(--primary);
+    border-color: var(--neon-green);
     transform: translateY(-3px);
     box-shadow: 0 5px 15px var(--glow);
 }
@@ -766,78 +759,64 @@ button {
     transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-5px);
 }
 
-.code-card-header {
-    background: var(--glow-strong);
-    padding: 0.75rem 1rem;
+/* ==========================================================================
+   PROFILE PHOTO (Hero)
+   ========================================================================== */
+.profile-photo {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid var(--glass-border);
+    justify-content: center;
+    margin-bottom: 0.75rem;
 }
 
-.code-dots {
-    display: flex;
-    gap: 6px;
-}
-
-.dot {
-    width: 10px;
-    height: 10px;
+.profile-photo img {
+    width: 480px;
+    height: auto;
     border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary);
+    box-shadow: 0 30px 60px -20px var(--shadow), 0 8px 22px rgba(0, 0, 0, 0.2);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
 }
 
-.dot-red {
-    background: rgb(155, 0, 0);
+.profile-photo img:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 40px 80px -30px var(--shadow);
 }
 
-.dot-yellow {
-    background: rgb(150, 150, 0);
+@media (max-width: 992px) {
+    .profile-photo img {
+        width: 240px;
+        height: 240px;
+        border-width: 6px;
+    }
 }
 
-.dot-green {
-    background: rgb(110, 165, 0);
+@media (max-width: 640px) {
+    .profile-photo img {
+        width: 160px;
+        height: 160px;
+        border-width: 4px;
+    }
 }
 
-.code-title {
-    font-family: monospace;
-    font-size: 0.8rem;
-    color: var(--muted-text);
+/* Profile badge placed where code card used to be */
+.profile-badge {
+    padding: 1.1rem 1.25rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
 }
 
-.code-card-body {
-    background: var(--code-card-body);
-    color: var(--code-card-text);
-    padding: 1.25rem;
-    font-family: 'Consolas', 'Fira Code', monospace;
-    font-size: 0.85rem;
-    line-height: 1.6;
-    overflow-x: auto;
-    user-select: None;
-}
-
-.code-keyword {
-    color: var(--code-keyword);
-}
-
-.code-class {
-    color: var(--code-class);
-}
-
-.code-func {
-    color: var(--code-func);
-}
-
-.code-type {
-    color: var(--code-type);
-}
-
-.code-string {
-    color: var(--code-string);
-}
 
 .scroll-down-btn {
     position: absolute;
-    bottom: 2rem;
+    bottom: .2rem;
     left: 50%;
     transform: translateX(-50%);
     display: flex;
@@ -917,7 +896,7 @@ button {
     font-family: var(--font-heading);
     font-size: 2.25rem;
     font-weight: 700;
-    color: var(--primary);
+    color: var(--neon-green);
     margin-bottom: 0.25rem;
 }
 
@@ -1272,7 +1251,7 @@ button {
     width: 16px;
     height: 16px;
     border-radius: 50%;
-    background: var(--code-func);
+    background: var(--neon-green);
     border: 3px solid var(--glass-border);
     box-shadow: 0 0 10px var(--glow);
 }
@@ -1454,6 +1433,10 @@ button {
     font-size: 0.95rem;
     color: var(--heading-color);
     font-weight: 500;
+}
+
+.contact-value:hover {
+    color: var(--primary);
 }
 
 .contact-form-wrapper {
@@ -1656,8 +1639,15 @@ button {
 /* Page content offset padding to prevent overlap */
 .main,
 .main-wrapper {
-    padding-left: calc(var(--icon-nav-width) + 2.5rem);
-    padding-right: 1.5rem;
+    /* Center page content: remove permanent left offset from floating nav
+       and use max-width with auto margins so content stays centered. */
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: var(--container-max-width);
+    box-sizing: border-box;
     transition: padding var(--transition-normal);
 }
 
@@ -1720,6 +1710,7 @@ button {
 .icon-nav-link .nav-icon {
     font-size: 1.25rem;
     transition: transform 0.3s ease, color 0.3s ease;
+    color: var(--nav-icon-color, var(--muted-text));
 }
 
 /* Hover Effects */
@@ -1735,13 +1726,13 @@ button {
 
 /* Active Section Highlight */
 .icon-nav-link.active-link {
-    color: var(--heading-color);
+    color: var(--heading);
     background: linear-gradient(135deg, var(--primary) 0%, var(--border) 100%);
     box-shadow: 0 0 12px var(--glow);
 }
 
 .icon-nav-link.active-link .nav-icon {
-    color: var(--heading-color);
+    color: var(--neon-green);
 }
 
 /* Tooltip Styling */
