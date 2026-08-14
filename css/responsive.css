@@ -1,0 +1,15 @@
+﻿@media (max-width: 920px) {
+  .hero-container, .contact-container, .footer-container, .skills-categories, .projects-grid, .certificates-grid, .experience-cards, .about-stats { grid-template-columns: 1fr; }
+  .nav-menu { position: fixed; inset: 0 0 auto auto; width: min(88vw, 320px); height: 100vh; padding: 1rem; background: var(--surface-strong); border-left: 1px solid var(--border); transform: translateX(100%); transition: transform var(--transition); box-shadow: -16px 0 40px var(--shadow); }
+  .nav-menu.show { transform: translateX(0); }
+  .nav-list { flex-direction: column; align-items: flex-start; padding-top: 4rem; }
+  .nav-close { display: grid; position: absolute; top: 1rem; right: 1rem; }
+}
+@media (max-width: 640px) {
+  .section { padding: 4.4rem 0; }
+  .hero { min-height: auto; padding-top: 2.2rem; }
+  .hero-buttons, .project-links { flex-direction: column; align-items: stretch; }
+  .btn { width: 100%; }
+  .hero-socials { flex-wrap: wrap; }
+  .nav-logo { font-size: 1.08rem; }
+}

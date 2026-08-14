@@ -1,0 +1,1535 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mohamed Rishad - Python Developer, Full Stack Developer, and Aspiring Cybersecurity Engineer. Portfolio showcasing projects in cryptography, secure software, and backend engineering.">
+    <meta name="keywords"
+        content="Mohamed Rishad, Python Developer, Cybersecurity Engineer, Full Stack Developer, Cryptography, Secure Software, Flask, BICT">
+    <meta name="author" content="Mohamed Rishad">
+    <meta name="theme-color" content="#0C1519">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohamedrishad.com/">
+    <meta property="og:title" content="Mohamed Rishad | Python Developer & Cybersecurity Engineer">
+    <meta property="og:description"
+        content="Portfolio of Mohamed Rishad - BICT (Hons) Undergraduate, Python Developer, and Aspiring Cybersecurity Engineer.">
+    <meta property="og:image" content="assets/images/og-preview.jpg">
+
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mohamedrishad.com/">
+    <meta property="twitter:title" content="Mohamed Rishad | Python Developer & Cybersecurity Engineer">
+    <meta property="twitter:description"
+        content="Portfolio of Mohamed Rishad - BICT (Hons) Undergraduate, Python Developer, and Aspiring Cybersecurity Engineer.">
+    <meta property="twitter:image" content="assets/images/og-preview.jpg">
+
+    <title>Mohamed Rishad | Python Developer & Aspiring Cybersecurity Engineer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Custom Pointer Cursor -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+    <div class="custom-cursor-follower" id="cursorFollower" aria-hidden="true"></div>
+
+    <!-- Navigation Bar -->
+    <!-- Floating Minimal Icon Navigation Bar -->
+    <nav class="icon-nav" id="iconNav" aria-label="Primary Navigation">
+        <div class="icon-nav-wrapper">
+            <ul class="icon-nav-list">
+                <li class="icon-nav-item">
+                    <a href="#home" class="icon-nav-link active-link" data-tooltip="Home" aria-label="Home">
+                        <i class="ri-home-4-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#about" class="icon-nav-link" data-tooltip="About" aria-label="About">
+                        <i class="ri-user-3-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#skills" class="icon-nav-link" data-tooltip="Skills" aria-label="Skills">
+                        <i class="ri-code-s-slash-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#projects" class="icon-nav-link" data-tooltip="Projects" aria-label="Projects">
+                        <i class="ri-folder-2-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#education" class="icon-nav-link" data-tooltip="Education" aria-label="Education">
+                        <i class="ri-graduation-cap-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#experience" class="icon-nav-link" data-tooltip="Experience" aria-label="Experience">
+                        <i class="ri-briefcase-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#certificates" class="icon-nav-link" data-tooltip="Certificates" aria-label="Certificates">
+                        <i class="ri-award-line nav-icon"></i>
+                    </a>
+                </li>
+                <li class="icon-nav-item">
+                    <a href="#contact" class="icon-nav-link" data-tooltip="Contact" aria-label="Contact">
+                        <i class="ri-mail-line nav-icon"></i>
+                    </a>
+                </li>
+
+                <!-- Separator Line -->
+                <li class="icon-nav-divider" role="separator"></li>
+
+                <!-- Theme Toggle Button -->
+                <li class="icon-nav-item">
+                    <button class="icon-nav-link theme-toggle-btn" id="themeToggle" data-tooltip="Toggle Theme"
+                        aria-label="Toggle Dark and Light Mode">
+                        <i class="ri-moon-line nav-icon moon-icon"></i>
+                        <i class="ri-sun-line nav-icon sun-icon hidden"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-bg-glow" aria-hidden="true"></div>
+            <div class="hero-container container grid">
+                <div class="hero-data fade-up">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span> Available for Cybersecurity &amp; Development Roles
+                    </div>
+                    <h1 class="hero-title">Hello, I'm <span class="gradient-text">Mohamed Rishad</span></h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-effect" id="typingText"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-description">
+                        BICT (Hons) undergraduate focused on building secure software, backend systems, and
+                        cybersecurity research projects. My work combines Python development, cryptography, automation,
+                        web technologies, and Windows security research to understand how systems can be builtâ€”and
+                        defendedâ€”more securely.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="assets/resume/Mohamed_Rishad_CV.pdf" class="btn btn-primary" download target="_blank"
+                            rel="noopener">
+                            <span>Download CV</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                        </a>
+                        <a href="#projects" class="btn btn-outline">
+                            <span>View Projects</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect with me:</span>
+                        <a href="https://github.com/m-rishad78" target="_blank" rel="noopener" class="social-link"
+                            aria-label="GitHub Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/m-rishad78" target="_blank" rel="noopener" class="social-link"
+                            aria-label="LinkedIn Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="#contact" class="social-link" aria-label="Send Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-left">
+                    <div class="code-card-glass">
+                        <div class="code-card-header">
+                            <div class="code-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="code-title">rishad's_profile.py</span>
+                        </div>
+                        <div class="code-card-body">
+                            <pre><b><code><span class="code-keyword">class</span> <span class="code-class">Engineer</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self) -> <span class="code-type">None</span>:
+        self.name: <span class="code-type">str</span> = <span class="code-string">"Mohamed Rishad"</span>
+        self.degree: <span class="code-type">str</span> = <span class="code-string">"BICT (Hons)"</span>
+        self.passions: <span class="code-type">list[str]</span> = [
+            <span class="code-string">"Python Engineering"</span>,
+            <span class="code-string">"Cybersecurity &amp; Crypto"</span>,
+            <span class="code-string">"Backend Systems"</span>,
+            <span class="code-string">"Process Automation"</span>
+        ]
+
+    <span class="code-keyword">def</span> <span class="code-func">get_status</span>(self) -> <span class="code-type">str</span>:
+        <span class="code-keyword">return</span> <span class="code-string">"Building secure software."</span>
+
+dev: <span class="code-class">Engineer</span> = Engineer()
+<span class="code-keyword">print</span>(dev.<span class="code-func">get_status</span>())</code></b></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down-btn" aria-label="Scroll down to About section">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-container grid">
+                    <div class="about-content reveal">
+                        <p class="about-text">
+                            I am a <strong>Bachelor of Information and Communication Technology (Hons)</strong>
+                            undergraduate with a
+                            strong interest in <strong>cybersecurity</strong>, <strong>software engineering</strong>,
+                            <strong>Python development</strong>, and <strong>secure system design</strong>.
+                        </p>
+                        <p class="about-text">
+                        <p>
+                            My projects span <strong>cryptographic applications</strong>, <strong>secure file
+                                storage</strong>, <strong>backend development</strong>,
+                            <strong>automation</strong>, <strong>networking</strong>, and <strong>controlled
+                                cybersecurity research</strong>. I enjoy understanding how
+                            software works at both the application and system level, from building Flask-based
+                            applications and cryptographic utilities to studying Windows internals, process injection,
+                            and attacker behavior in isolated laboratory environments.
+                        </p><br>
+
+                        <p>
+                            I am particularly interested in <strong>defensive security</strong>, <strong>vulnerability
+                                research</strong>, <strong>malware analysis</strong>, <strong>reverse
+                                engineering</strong>, <strong>cryptography</strong>, and <strong>security-focused
+                                software engineering</strong>.
+                        </p><br>
+
+                        <p>
+                            My goal is to become a <strong>Cybersecurity Engineer</strong> who can combine strong
+                            software engineering fundamentals with practical security knowledge to design, analyze, and
+                            protect reliable systems.
+                        </p>
+                        </p>
+
+                        <div class="about-stats grid">
+                            <div class="stat-card glass-card counter-box">
+                                <h3 class="stat-number"><span class="counter" data-target="8">10</span>+</h3>
+                                <p class="stat-label">Security &amp; Python Projects</p>
+                            </div>
+                            <div class="stat-card glass-card counter-box">
+                                <h3 class="stat-number"><span class="counter" data-target="100">100</span>%</h3>
+                                <p class="stat-label">Security-First Mindset</p>
+                            </div>
+                            <div class="stat-card glass-card counter-box">
+                                <h3 class="stat-number"><span class="counter" data-target="4">8</span>+</h3>
+                                <p class="stat-label">Core Technical Domains</p>
+                            </div>
+                        </div>
+
+                        <div class="about-interests">
+                            <h3 class="interests-title">Core Fields of Interest</h3>
+                            <div class="interests-tags">
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg> Cybersecurity</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6" />
+                                        <polyline points="8 6 2 12 8 18" />
+                                    </svg> Python Development</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                                        <line x1="6" y1="6" x2="6.01" y2="6" />
+                                        <line x1="6" y1="18" x2="6.01" y2="18" />
+                                    </svg> Flask Framework</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="3" />
+                                        <path
+                                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                                    </svg> Automation</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                        <circle cx="12" cy="7" r="4" />
+                                    </svg> Backend Engineering</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg> Cryptography</span>
+                                <span class="tag"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg> Malware Analysis & Reverse Engineering</span><span class="tag"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg> Windows Internals</span><span class="tag"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg> Networking & Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Technical Competencies</span>
+                    <h2 class="section-title">Skills &amp; Expertise</h2>
+                </div>
+
+                <div class="skills-categories grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6" />
+                                    <polyline points="8 6 2 12 8 18" />
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Programming Languages</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">primary</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="90"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C/C++</span>
+                                    <span class="skill-percentage">Working Knowledge</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="75"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Go</span>
+                                    <span class="skill-percentage">Working Knowledge</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="75"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript (ES6+)</span>
+                                    <span class="skill-percentage">Working Knowledge</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 / CSS3</span>
+                                    <span class="skill-percentage">Working Knowledge</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="85"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percentage">Working Knowledge</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity & Cryptography -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Cybersecurity &amp; Cryptography</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Hybrid Encryption (AES + RSA)</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="88"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Process Injection Concepts</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Malware Analysis Concepts</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C2 Architecture Concepts</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Honeypot Engineering</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks & Technologies -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                                    <line x1="6" y1="6" x2="6.01" y2="6" />
+                                    <line x1="6" y1="18" x2="6.01" y2="18" />
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Backend &amp; Web Development</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="85"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Flask</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="85"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQLAlchemy</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="88"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQLite</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Secure Authentication</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="80"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Developer Tools & Environment -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-card-header">
+                            <div class="skill-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Development &amp; Tools</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git & GitHub</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="82"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code / Visual Studio</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="90"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Linux / Unix Shell</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="78"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">FFmpeg</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="78"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Nuitka</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="78"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">PyCryptodome</span>
+                                </div>
+                                <div class="skill-bar"><span class="skill-progress" data-progress="78"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Portfolio Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <!-- Project Category Filters -->
+                <div class="project-filters reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="security">Security &amp; Crypto</button>
+                    <button class="filter-btn" data-filter="web">Web &amp; Backend</button>
+                    <button class="filter-btn" data-filter="utility">Utilities &amp; Tools</button>
+                </div>
+
+                <div class="projects-grid grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Secure File Vault slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/secure-file-vault/1.png"
+                                        alt="Secure File Vault - UI overview">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/secure-file-vault/2.png"
+                                        alt="Secure File Vault - encryption settings">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/secure-file-vault/3.png"
+                                        alt="Secure File Vault - key management">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/secure-file-vault/4.png"
+                                        alt="Secure File Vault - file list">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/secure-file-vault/5.png"
+                                        alt="Secure File Vault - export dialog">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Secure File Encryption Vault</h3>
+                            <p class="project-description">
+                                A security-focused file storage application built with Python and Flask for securely
+                                encrypting and managing sensitive files locally. The project uses AES-256-GCM
+                                authenticated encryption together with password-based key derivation to protect stored
+                                data against unauthorized access and tampering.
+
+                                The vault provides a controlled web interface for uploading, encrypting, managing, and
+                                retrieving protected files while maintaining a clear separation between authentication,
+                                encryption, storage, and file-management components.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">AES-GCM</span>
+                                <span class="badge">Cryptography</span>
+                                <span class="badge">Flask</span>
+                                <span class="badge">Sqlite</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/m-rishad78/hyb-vault" target="_blank" rel="noopener"
+                                    class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://linkedin.com/in/m-rishad78" target="_blank" rel="noopener"
+                                    class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Process injection project slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/process-injection/1.jpg" alt="Process injection overview">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/process-injection/2.jpg"
+                                        alt="Windows process hollowing research">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/process-injection/3.jpg"
+                                        alt="Go and Python dual-language tool architecture">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/process-injection/4.jpg"
+                                        alt="Low-level Windows internals and code execution">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Process Injection Simulation Lab</h3>
+                            <div class="project-description">
+                                <p><strong>Windows Process Injection &amp; RAT Simulation</strong></p>
+                                <p>
+                                    A controlled cybersecurity research project exploring Windows internals, process
+                                    injection, and attacker techniques in an isolated lab environment.
+                                </p>
+                                <p>
+                                    The project began as a Python-based Remote Administration Tool (RAT) simulation
+                                    capable
+                                    of screen capture, webcam access, audio recording, command execution, and file
+                                    management. To better understand low-level Windows execution, the core components
+                                    were
+                                    later rebuilt in Go, while Python remained responsible for modular
+                                    system-interaction features.
+                                </p>
+                                <p>
+                                    A major focus of the research was Process Hollowing (MITRE ATT&amp;CK
+                                    T1055.012)â€”studying how a legitimate process can be manipulated at runtime and how
+                                    defenders can identify the resulting behavioral indicators.
+                                </p>
+                                <p><strong>Key Areas</strong></p>
+                                <ul>
+                                    <li>Windows process &amp; memory internals</li>
+                                    <li>Process Injection &amp; Process Hollowing</li>
+                                    <li>Go + Python integration</li>
+                                    <li>C2 architecture concepts</li>
+                                    <li>System monitoring &amp; behavioral detection</li>
+                                    <li>Red-team simulation and malware analysis</li>
+                                </ul>
+                                <p><strong>Purpose:</strong> Educational research, controlled red-team simulations, and
+                                    defensive security analysis.</p>
+                            </div>
+                            <div class="project-badges">
+                                <span class="badge">Go</span>
+                                <span class="badge">Python</span>
+                                <span class="badge">Windows Internals</span>
+                                <span class="badge">Process Injection</span>
+                                <span class="badge">T1055</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_cybersecurity-redteam-malwareanalysis-activity-7451347793044062208-VRrB?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Remote Access Tool (RAT) Simulation">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/c2/1.png"
+                                        alt="Remote Access Tool (RAT) simulation overview">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/c2/2.png">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/c2/3.png">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Remote Access Tool (RAT)</h3>
+                            <p class="project-description">
+                                A Python-based Remote Access Tool (RAT) simulation built for authorized cybersecurity
+                                research and Red Team lab environments. The project demonstrates C2 communication
+                                through the Telegram Bot API, along with Windows system reconnaissance, remote command
+                                execution, screen/webcam capture, audio recording, and controlled file transfer.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Go</span>
+                                <span class="badge">Python</span>
+                                <span class="badge">Windows</span>
+                                <span class="badge">T1055</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_cybersecurity-infosec-redteam-activity-7423787945985495040-LEgN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="SSH Honeypot project slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/ssh-honeypot/1.jpg" alt="SSH Honeypot overview">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/ssh-honeypot/2.jpg" alt="Captured SSH session">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/ssh-honeypot/3.jpg" alt="Telemetry and JSON logs">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SSH Honeypot Engineering</h3>
+                            <p class="project-description">
+                                High-interaction SSH honeypot built with Paramiko to study attacker behaviour in a
+                                controlled lab. Features password auth observation, fake filesystem, interactive shell
+                                emulation, command-response mimicry, structured JSON telemetry, and concurrent session
+                                support.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">Paramiko</span>
+                                <span class="badge">Networking</span>
+                                <span class="badge">Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_honeypot-ssh-pythonproject-activity-7421270615661260800-i3Bk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Keylogger project slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/keylogger/1.png" alt="Keylogger UI and telemetry">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/keylogger/2.png" alt="C2 communication logs screenshot">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Keylogger &amp; C2 Communication</h3>
+                            <p class="project-description">
+                                Educational keylogger simulation exploring keystroke capture and simulated C2
+                                communication via a Discord-based channel for defensive study. Implemented with
+                                asynchronous logging, periodic transmission, and structured telemetry for analysis.
+                                Developed strictly for learning and detection research in controlled environments.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">Async</span>
+                                <span class="badge">Discord</span>
+                                <span class="badge">Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_cybersecurity-keylogger-malwareanalysis-activity-7418727699357020160-aRvN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500" aria-label="Worm project slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/worm/1.png" alt="Worm analysis - environment scan">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/worm/2.png" alt="Worm behavior - replication diagram">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/worm/3.png" alt="Worm telemetry and detection notes">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Worm Behavior Analysis</h3>
+                            <p class="project-description">
+                                Defensive research into autonomous replication and propagation patterns. Examines
+                                environment discovery, target identification, benign replication concepts, and
+                                detection strategies. The project focuses on analysis and defensive understanding,
+                                not operational development.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Research</span>
+                                <span class="badge">Detection</span>
+                                <span class="badge">Forensics</span>
+                                <span class="badge">Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    Notes
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_cybersecurity-malwareanalysis-ethicalhacking-activity-7417639945743519745-DBDI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 7 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Ransomware encryption simulation slideshow">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/ransomeware/1.png"
+                                        alt="Ransomware encryption simulation overview">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/ransomeware/2.png" alt="Hybrid cryptography architecture">
+                                </div>
+                                <div class="slide">
+                                    <img src="assets/images/ransomeware/3.png"
+                                        alt="Encrypted file processing and format">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Ransomware Encryption Simulation</h3>
+                            <p class="project-description">
+                                Educational simulation of ransomware-style file encryption built to study hybrid
+                                cryptography, key exchange, authenticated AES-GCM, PBKDF2-protected key material, and
+                                chunked secure file processing.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">AES-GCM</span>
+                                <span class="badge">RSA-OAEP</span>
+                                <span class="badge">Cryptography</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_cybersecurity-cryptography-python-activity-7416901896071913472--gSH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 8 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Hybrid File Encryption Suite">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/hybrid-enc/1.png"
+                                        alt="Hybrid File Encryption Suite overview">
+                                </div>
+                            </div>
+                            <div class="project-slideshow" data-interval="3500"
+                                aria-label="Hybrid File Encryption Suite">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/hybrid-enc/2.png"
+                                        alt="Hybrid File Encryption Suite command-line interface">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Hybrid File Encryption Suite</h3>
+                            <p class="project-description">
+                                Cryptographic application combining RSA asymmetric key exchange with AES symmetric speed
+                                for secure multi-party file transfer workflows.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">RSA</span>
+                                <span class="badge">AES-256</span>
+                                <span class="badge">PyCryptodome</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/m-rishad78/hybrid-encryption" target="_blank" rel="noopener"
+                                    class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_python-cybersecurity-cryptography-activity-7409637563772203008-3usu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 9 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500" aria-label="AES Encryption Utility">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/aes/1.png" alt="AES Encryption Utility overview">
+                                </div>
+                            </div>
+                            <div class="project-slideshow" data-interval="3500" aria-label="AES Encryption Utility">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/aes/2.png"
+                                        alt="AES Encryption Utility command-line interface">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AES Encryption Utility</h3>
+                            <p class="project-description">
+                                Focused cryptographic CLI engine facilitating fast, configurable AES block cipher modes
+                                (CBC, GCM) for text payload protection.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">AES</span>
+                                <span class="badge">CLI</span>
+                                <span class="badge">Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/m-rishad78/aes-cbc-encryption" target="_blank"
+                                    rel="noopener" class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_python-opensource-encryption-activity-7407273263782866945-LS_t?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 10 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500" aria-label="RSA Cipher Implementation">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/rsa/1.png" alt="RSA Cipher Implementation overview">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">RSA Cipher Implementation</h3>
+                            <p class="project-description">
+                                Mathematical demonstration program implementing prime generation, modular
+                                exponentiation, and keypair generation algorithms from scratch.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">RSA</span>
+                                <span class="badge">Math</span>
+                                <span class="badge">Cryptography</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/m-rishad78/rsa-cipher" target="_blank" rel="noopener"
+                                    class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_python-cryptography-cybersecurity-activity-7409261026061389824-dV5I?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 11 -->
+                    <article class="project-card glass-card reveal" data-category="security">
+                        <div class="project-img-wrapper">
+                            <div class="project-slideshow" data-interval="3500" aria-label="Image Steganography Engine">
+                                <div class="slide slide-active">
+                                    <img src="assets/images/steganography/1.jpg"
+                                        alt="Image Steganography Engine overview">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Image Steganography Engine</h3>
+                            <p class="project-description">
+                                Covert data embedding system utilizing Least Significant Bit (LSB) manipulation
+                                algorithms to hide encrypted messages within image pixel data.
+                            </p>
+                            <div class="project-badges">
+                                <span class="badge">Python</span>
+                                <span class="badge">Pillow</span>
+                                <span class="badge">LSB</span>
+                                <span class="badge">Steganography</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/m-rishad78/steganography" target="_blank" rel="noopener"
+                                    class="btn btn-sm btn-outline">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/posts/m-rishad78_python-steganography-cybersecurity-activity-7410674125947699200-TM-t?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGD72M0BxCLvV_QDX2aBGI7e_TJU9p_RtSg"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    Linkedin
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section" id="education">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Academic Journey</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="timeline-wrapper reveal">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-date">Current Student</span>
+                                <h3 class="timeline-title">Bachelor of Information and Communication Technology (Hons)
+                                </h3>
+                                <h4 class="timeline-institution">Undergraduate Student</h4>
+                                <p class="timeline-description">
+                                    Specializing in Software Technology, Cybersecurity Architecture, Cryptographic
+                                    Principles, Database Systems, Data Structures &amp; Algorithms, and Network
+                                    Infrastructure.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Career Path</span>
+                    <h2 class="section-title">Experience &amp; Work</h2>
+                </div>
+
+                <div class="experience-cards grid">
+                    <div class="experience-card glass-card reveal">
+                        <div class="exp-header">
+                            <div class="exp-badge">Active Pursuit</div>
+                            <span class="exp-date">Present</span>
+                        </div>
+                        <h3 class="exp-title">Seeking Cybersecurity &amp; Software Engineering Internship</h3>
+                        <h4 class="exp-company">Tech Companies &amp; Security Firms</h4>
+                        <p class="exp-description">
+                            Actively seeking an internship where I can apply my skills in Python development,
+                            cybersecurity, secure software engineering, backend development, cryptography, and security
+                            research.
+                        </p>
+                    </div>
+
+                    <div class="experience-card glass-card reveal">
+                        <div class="exp-header">
+                            <div class="exp-badge">Project Work</div>
+                            <span class="exp-date">2023 - Present</span>
+                        </div>
+                        <h3 class="exp-title">Personal &amp; Academic Projects</h3>
+                        <h4 class="exp-company">Independent Developer</h4>
+                        <p class="exp-description">
+                            Developing software and cybersecurity projects to strengthen practical engineering skills
+                            across Python development, cryptography, backend systems, automation, networking, Windows
+                            internals, and security research.<br><br>
+
+                            My project work includes secure file encryption, authentication systems, cryptographic
+                            implementations, SSH honeypots, cybersecurity simulations, and Windows security research.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section class="certificates section" id="certificates">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Achievements</span>
+                    <h2 class="section-title">Certifications & Learning</h2>
+                </div>
+                <div class="timeline-wrapper reveal">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content glass-card">
+                                <h4 class="timeline-institution">Undergraduate Student</h4>
+                                <p class="timeline-description">
+                                    Currently building practical cybersecurity and software engineering experience
+                                    through academic study, independent research, hands-on projects, and continuous
+                                    technical learning.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-title-wrapper reveal">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-container grid">
+                    <div class="contact-info reveal">
+                        <h3 class="contact-info-title">Let's build something secure together</h3>
+                        <p class="contact-info-text">
+                            I'm currently looking for opportunities to grow as a cybersecurity and software engineering
+                            professional. If you're looking for an intern interested in Python development,
+                            cybersecurity research, secure backend systems, cryptography, or security engineering, I'd
+                            be happy to connect.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:contact@mohamedrishad840@gmail.com"
+                                        class="contact-value">mohamedrishad840@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                        <rect x="2" y="9" width="4" height="12" />
+                                        <circle cx="4" cy="4" r="2" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/m-rishad78" target="_blank" rel="noopener"
+                                        class="contact-value">linkedin.com/in/m-rishad78</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">GitHub</span>
+                                    <a href="https://github.com/m-rishad78" target="_blank" rel="noopener"
+                                        class="contact-value">github.com/m-rishad78</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Sri Lanka</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper glass-card reveal">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input"
+                                    placeholder="e.g. Mohamed Rishad" required>
+                                <span class="error-message" id="nameError">Please enter your full name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="e.g. mohamed.rishad@example.com" required>
+                                <span class="error-message" id="emailError">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-input"
+                                    placeholder="How can I help?" required>
+                                <span class="error-message" id="subjectError">Please enter a subject.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" rows="5"
+                                    placeholder="Tell me about your project, opportunity, or inquiry..."
+                                    required></textarea>
+                                <span class="error-message" id="messageError">Please enter your message (at least 10
+                                    characters).</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13" />
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                                </svg>
+                            </button>
+
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container grid">
+            <div class="footer-content">
+                <p class="footer-description">
+                    Python Developer & Aspiring Cybersecurity Engineer Building secure, reliable, and practical software
+                    with a focus on cybersecurity and automation.
+                </p>
+            </div>
+
+            <div class="footer-links-group">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home" class="footer-link">Home</a></li>
+                    <li><a href="#about" class="footer-link">About</a></li>
+                    <li><a href="#skills" class="footer-link">Skills</a></li>
+                    <li><a href="#projects" class="footer-link">Projects</a></li>
+                    <li><a href="#contact" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social-group">
+                <h3 class="footer-title">Follow Me</h3>
+                <div class="footer-socials">
+                    <a href="https://github.com/m-rishad78" target="_blank" rel="noopener" class="social-link"
+                        aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/m-rishad78" target="_blank" rel="noopener" class="social-link"
+                        aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p class="footer-copy">&copy; 2026 Mohamed Rishad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top of page">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5" />
+            <polyline points="5 12 12 5 19 12" />
+        </svg>
+    </a>
+
+    <!-- JavaScript Files -->
+    <script src="js/typing.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

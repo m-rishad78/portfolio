@@ -1,0 +1,40 @@
+﻿@keyframes drift {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.hero-bg-glow {
+  animation: drift 4.8s ease-in-out infinite;
+}
+
+.scroll-down-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+  color: var(--muted);
+}
+
+.scroll-mouse {
+  width: 2.2rem;
+  height: 3.2rem;
+  border: 2px solid var(--muted);
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+}
+
+.scroll-wheel {
+  width: 0.34rem;
+  height: 0.74rem;
+  border-radius: 999px;
+  background: var(--muted);
+  animation: drift 1.2s ease-in-out infinite;
+}
